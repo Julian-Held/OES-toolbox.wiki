@@ -1,4 +1,3 @@
-# Installation
 The software is currently only [available](https://github.com/mimurrayy/OES-toolbox/releases/latest) for Windows. The executable can be installed as usual and will contain everything you need to run the software.
 > [!NOTE]
 > Running the line identification module requires an internet connection.
