@@ -1,4 +1,11 @@
-Please make sure to cite the appropriate sources when publishing results using OES toolbox. What source to cite depends on which functionality you are using.
+The software has a DOI via zenodo:
+
+> Julian Held (2024) OES-toolbox: v0.3.2 https://doi.org/10.5281/zenodo.13986865
+
+
+Please make sure to cite all appropriate sources when publishing results obtained using the software.
+
+What source to cite depends on which functionality you are using:
 
 ## Emission Line Identification
 The identification tab uses [owlspec](https://github.com/mimurrayy/owl) to fetch the data listed by the [NIST Atomic Spectra Database](https://physics.nist.gov/asd). These can be cited as follows:
