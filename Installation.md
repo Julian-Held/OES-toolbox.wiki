@@ -6,10 +6,10 @@ The Windows installer is currently not digitally signed, which means that you wi
 
 After that, you can proceed with the installation. I recommend choosing 'Install just for me' when the question comes up.
 
-# Updating
+## Updating
 To update the software to a new version, first uninstall the old version. Then, download the new release and install it as described above. You can always check the installed version in the menu `Help -> About`.
 
-# Manual Installation for Development/MacOS/Linux 
+## Manual Installation for Development/MacOS/Linux 
 The software is completely OS agnostic and can be run on MacOS or Linux (untested, please create an issue if there are problems). The reason for not releasing installers is just the complexity of bundling all of the many dependencies in a good way. 
 
 However, a manual installation is fairly easy, if you already have a working Python installation. For MacOS, Python can be installed using [Anaconda](https://www.anaconda.com/download). Under Linux, you just need pip, which will be in your distribution's repositories (e.g. `sudo apt install python3-pip`).
