@@ -34,7 +34,11 @@ Once the proper initial values and settings are found, pressing "Fit" will start
 
 Note that multiple band structures can be fit at once, which is important in case they overlap, as in the example above. You can then optionally allow the fit algorithm to use different $T_{rot}$ and $T_{vib}$ for each band. However, they will use the same start values. 
 
-The right-click context menu of entries in the results table at the bottom of the module tab allows to plot them in the graph view or remove them. The complete table can be exported using the "Save data" button or the File -> Export menu in the menu bar at the top of the window.
+The right-click context menu of entries in the results table at the bottom of the module tab allows to plot them in the graph view or remove them. 
+
+<img src="https://github.com/user-attachments/assets/191d2ede-4e26-4a16-97e8-ccc35c610031" width=400px>
+
+The complete table can be exported using the "Save data" button or the File -> Export menu in the menu bar at the top of the window.
 
 ## Citations
 Please see the [dedicated wiki article](https://github.com/mimurrayy/OES-toolbox/wiki/How-to-cite#molecular-bands) on how to cite the proper sources when publishing results obtained with this module.
