@@ -30,6 +30,16 @@ For files that already contain acquired background data (like Avantes files), th
 
 Alternatively, the background data from a separate file can be used. This file can be selected by using the "Open" button at the bottom of the tab or from the file list above, using right-clicking on the file to open the context menu and selecting "Use as background". If the selected background file has a different size (different amount of pixels) than the main data file, background subtraction will silently fail.
 
+### Supported File Formats
+The software currently supports the following file types:
+- Avantes .txt: Supports optional background subtraction and multiple measurements.
+- Andor .asc
+- Ocean Optics txt
+- Other Text/ascii/csv: Automatic determination of headers, delimiters and decimal symbol. Please open an issue with an example if your text file fails to load.
+- Avantes .RAW8 (but not .RWD8 or .STR8)
+- Andor .sif
+- Princeton Instruments .SPE
+
 ## Spectrometer Settings
 ### Sensitivity Calibration
 The settings tab in the left pane contains spectrometer settings. Here, you can apply an intensity calibration to account for the wavelength dependency of the detector sensitivity. To this end, you need to place a calibration file into the correct folder, which you can open by pressing the "Open folder" button. Please make sure that the file is a text file that contains only two columns, with the wavelength in nm and the sensitivity of the spectrometer in arbitrary units, representing the photon count per second. The file must use a point as the decimal delimiter and tab as the delimiter between the two columns. You can place multiple files in the folder and select between them using the combo box. 
