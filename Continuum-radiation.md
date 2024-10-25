@@ -9,7 +9,7 @@ The module on continuum emission so far only supports black body radiation.
 
 The menu allows you to select a starting temperature. Pressing "Show" will display the corresponding radiation. Median and minimum filters may help remove line emission from the spectrum prior to fitting. Pressing "Show" with enabled filters will also show the filtered spectrum. The option "Fit vertical offset" can be useful if the background subtraction does not produce the correct baseline. However, the option should be used with care, since the vertical offset can be of physical importance, especially when fitting small parts of the continuum spectrum. 
 
-After the correct setting have been chosen, pressing "Fit" will perfrom the fit.
+After the correct setting have been chosen, pressing "Fit" will perform the fit.
 
 By default, all spectra shown in the graph view are fitted, allowing multiple spectra to be analyzed at once. This behavior can be changed to instead fit the spectra of all files selected by a checkmark in the file list (dropdown menu "Fit all displayed" -> "Fit all selected"). 
 
