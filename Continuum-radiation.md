@@ -17,3 +17,7 @@ By default, all spectra shown in the graph view are fitted, allowing multiple sp
 The right-click context menu of entries in the results table at the bottom of the module tab allows to plot them in the graph view or remove them.
 
 The complete table can be exported using the "Save data" button or the File -> Export menu in the menu bar at the top of the window.
+
+## Citation
+The equations were taken from [Kunze's excellent book on plasma spectroscopy](https://link.springer.com/book/10.1007/978-3-642-02233-3):
+- Kunze H-J: 2009 Introduction to plasma spectroscopy (Berlin ; New York: Springer)
