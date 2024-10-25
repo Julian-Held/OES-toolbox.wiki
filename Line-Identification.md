@@ -13,3 +13,13 @@ Instead of using the relative intensity values tabulated by the NIST asd, the in
 
 
 The table at the bottom of the module tab shows the data obtained from NIST asd, for reference. 
+
+
+## Citation
+
+The identification tab uses [owlspec](https://github.com/mimurrayy/owl) to fetch the data listed by the [NIST Atomic Spectra Database](https://physics.nist.gov/asd). These can be cited as follows:
+
+- Julian Held: (2024) owl spectroscopic library (v0.3.0) [https://doi.org/10.5281/zenodo.11002438](https://doi.org/10.5281/zenodo.11002438)
+- Kramida, A., Ralchenko, Yu., Reader, J. and [NIST ASD Team](https://physics.nist.gov/PhysRefData/ASD/index.html#Team) (2023). _NIST Atomic Spectra Database_ (version 5.11). Available: [https://physics.nist.gov/asd](https://physics.nist.gov/asd) [Sat Apr 20 2024]. National Institute of Standards and Technology, Gaithersburg, MD. DOI: [https://doi.org/10.18434/T4W30F](https://doi.org/10.18434/T4W30F)
+
+Up to date citation information for NIST ASD is provided here: https://physics.nist.gov/PhysRefData/ASD/Html/verhist.shtml 
