@@ -20,6 +20,8 @@ All subfolders are also added to the list and can be explored in the list as sho
 
 Individual files can be removed again from the list using a right-click context menu on the file. All files can be cleared out using the "Clear button" below the file list.
 
+The spectra of selected files will be shown in the graph view in the middle pane. Multiple spectra can be shown simultaneously by using crtl + left click. Alternativley, the behavior can be changed to only plot spectra that are enabled using the small checkbox left to the file name. The dropdown menu below the file list allows you to change between these "plot selected" and "plot checked" modes.
+
 ### Background Subtraction
 
 For files that already contain acquired background data (like Avantes files), this background is subtracted by default. An option will be shown at the bottom to disable the background subtraction. This menu is hidden if no background data is found within the file.
