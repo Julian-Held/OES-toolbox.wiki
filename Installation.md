@@ -2,7 +2,7 @@ The software is currently only [available](https://github.com/mimurrayy/OES-tool
 > [!NOTE]
 > Running the line identification module requires an internet connection.
 
-The Windows installer is currently not digitally signed, which means that you will see an error after starting the installation. A screen will pop up informing you that the information was blocked. Clicking 'more information' at the bottom of this screen will show a 'run anyway' button to show up, which you can use to install the program. I'm working on getting the installer signed to make this step unnecessary.
+The Windows installer is currently not digitally signed, which means that you will see an error after starting the installation. A screen will pop up informing you that the information was blocked. Clicking 'more information' will reveal a 'run anyway' button, which you can use to install the program. I'm working on getting the installer signed to make this step unnecessary.
 
 After that, you can proceed with the installation. I recommend choosing 'Install just for me' when the question comes up.
 
