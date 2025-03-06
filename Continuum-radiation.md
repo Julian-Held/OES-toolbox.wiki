@@ -2,7 +2,7 @@ The module on continuum emission so far only supports black body radiation.
 
 
 > [!WARNING]
-> When trying to fit continuum radiation you must use intensity/sensitivity calibration to obtain remotley accurate results.
+> When trying to fit continuum radiation you must use intensity/sensitivity calibration to obtain remotely accurate results.
 
 
 ![cont](https://github.com/user-attachments/assets/11c6e7af-d33d-4a79-b79b-1e2f9b62650f)
