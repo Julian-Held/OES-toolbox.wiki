@@ -1,4 +1,4 @@
-The software is currently only [available](https://github.com/mimurrayy/OES-toolbox/releases/latest) for Windows. The executable can be installed as usual and will contain everything you need to run the software.
+The software is [available](https://github.com/mimurrayy/OES-toolbox/releases/latest) for Windows, Linux and MacOS (M-Series). The executables can be installed as usual for the respective platform and will contain everything you need to run the software.
 > [!NOTE]
 > Running the line identification module requires an internet connection.
 
@@ -6,19 +6,14 @@ The Windows installer is currently not digitally signed, which means that you wi
 
 After that, you can proceed with the installation. I recommend choosing 'Install just for me' when the question comes up.
 
-## Updating
-To update the software to a new version, first uninstall the old version. Then, download the new release and install it as described above. You can always check the installed version in the menu `Help -> About`.
 
-## Manual Installation for Development/MacOS/Linux 
-The software is completely OS agnostic and can be run on MacOS or Linux (untested, please create an issue if there are problems). The reason for not releasing installers is just the complexity of bundling all of the many dependencies in a good way. 
-
-However, a manual installation is fairly easy, if you already have a working Python installation. For MacOS, Python can be installed using [Anaconda](https://www.anaconda.com/download). Under Linux, you just need pip, which will be in your distribution's repositories (e.g. `sudo apt install python3-pip`).
-Then, you can install the dependencies using either the Anaconda prompt or the regular terminal (migh need to use `pip3` for older Linux distributions):
+## Manual Installation for Development
+Install the required dependencies using pip:
 ``` 
 pip install owlspec moose-spectra pyqtgraph PyQt6 sif-parser file-read-backwards matplotlib
 ```
 
-Then, [download](https://github.com/mimurrayy/OES-toolbox/releases/latest) and unpack the source code into a folder. Open a terminal (or the anaconda prompt) in this folder and run the software (might need to use `python3` for older Linux distributions):
+Then, [download](https://github.com/mimurrayy/OES-toolbox/releases/latest) and unpack the source code into a folder. Open a terminal in this folder and run the software:
 ``` 
 python OES-toolbox.py
 ``` 
