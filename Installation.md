@@ -2,9 +2,11 @@ The software is [available](https://github.com/mimurrayy/OES-toolbox/releases/la
 > [!NOTE]
 > Running the line identification module requires an internet connection.
 
-The Windows installer is currently not digitally signed, which means that you will see an error after starting the installation. A screen will pop up informing you that the information was blocked. Clicking 'more information' will reveal a 'run anyway' button, which you can use to install the program. I'm working on getting the installer signed to make this step unnecessary.
+The **Windows** installer is currently not digitally signed, which means that you will see an error after starting the installation. A screen will pop up informing you that the information was blocked. Clicking 'more information' will reveal a 'run anyway' button, which you can use to install the program. After that, you can proceed with the installation. I recommend choosing 'Install just for me' when the question comes up.
 
-After that, you can proceed with the installation. I recommend choosing 'Install just for me' when the question comes up.
+Similarly, the installation will be blocked on modern version of **MacOS** for the same reason. To allow the installation, go to setting -> Privacy & Security where the app should be listed. Click open -> Open Anyway and then supply your password. More infos can be found [here](https://support.apple.com/en-gb/guide/mac-help/mh40616/mac).
+
+
 
 
 ## Manual Installation for Development
